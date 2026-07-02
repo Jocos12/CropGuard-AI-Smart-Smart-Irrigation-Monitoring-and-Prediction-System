@@ -1,0 +1,17 @@
+from rest_framework import serializers
+from .models import Device
+from .models import SensorReading
+
+class DeviceSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = Device
+        fields = "__all__"
+
+
+
+class SensorReadingSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = SensorReading
+        fields = "__all__"
